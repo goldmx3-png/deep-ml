@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:34:55.917Z",
+  "generated_at": "2026-12-08T06:02:11.359Z",
   "items": {
     "problem:950": {
       "kind": "problem",
@@ -800,6 +800,19 @@
       "last_pushed_at": "2026-12-01T04:34:54.966Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:375": {
+      "kind": "problem",
+      "id": "375",
+      "title": "Learned Positional Embeddings",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/375",
+      "path": "problems/0375-learned-positional-embeddings",
+      "first_solved_at": "2026-12-08T06:02:10.448Z",
+      "last_pushed_at": "2026-12-08T06:02:10.448Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
