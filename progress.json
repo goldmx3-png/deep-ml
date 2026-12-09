@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:29:24.938Z",
+  "generated_at": "2026-12-09T07:02:56.711Z",
   "items": {
     "problem:950": {
       "kind": "problem",
@@ -826,6 +826,19 @@
       "last_pushed_at": "2026-12-08T06:29:23.622Z",
       "language": "python",
       "lines": 5
+    },
+    "problem:312": {
+      "kind": "problem",
+      "id": "312",
+      "title": "Quotient Rule for Derivatives",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/312",
+      "path": "problems/0312-quotient-rule-for-derivatives",
+      "first_solved_at": "2026-12-09T07:02:55.347Z",
+      "last_pushed_at": "2026-12-09T07:02:55.347Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
